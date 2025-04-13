@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assistant IA Local</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="theme-selector">
+        <button class="theme-btn" id="themeBtn">Changer de thème</button>
+        <div class="theme-dropdown" id="themeDropdown">
+            <div class="theme-option" data-theme="default">Défaut</div>
+            <div class="theme-option" data-theme="minimaliste">Minimaliste</div>
+            <div class="theme-option" data-theme="professionnel">Professionnel</div>
+            <div class="theme-option" data-theme="sombre">Mode sombre</div>
+        </div>
+    </div>
+  <div class="chat-container">
+    <div class="chat-box" id="chat-box">
+      <!-- messages ici -->
+    </div>
+    <div class="input-area">
+      <input type="text" id="user-input" placeholder="Poser une question..." />
+      <button onclick="sendMessage()">Envoyer</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

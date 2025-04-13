@@ -1,0 +1,16 @@
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+.env/
+venv/
+
+# Fichiers sensibles
+*.env
+
+# Fichiers de logs
+*.log
+
+# Fichiers de bases de données
+*.db
