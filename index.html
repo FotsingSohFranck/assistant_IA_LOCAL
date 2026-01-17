@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Assistant IA Local</title>
+  <title>Xenos Assistante IA Local</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    
     <div class="theme-selector">
         <button class="theme-btn" id="themeBtn">Changer de thème</button>
         <div class="theme-dropdown" id="themeDropdown">
@@ -19,9 +20,13 @@
   <div class="chat-container">
     <div class="chat-box" id="chat-box">
       <!-- messages ici -->
+
+      <div class="hello message">
+      <h2>Hello 👋🏾! </h2> <p>I am Xenos, your local AI assistant. What can I do for you ?</p> 
+    </div>
     </div>
     <div class="input-area">
-      <input type="text" id="user-input" placeholder="Poser une question..." />
+      <textarea type="text" id="user-input" placeholder="XENOS..." ></textarea>
       <button onclick="sendMessage()">Envoyer</button>
     </div>
   </div>

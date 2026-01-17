@@ -35,7 +35,7 @@ def ask_ollama():
 
         # Appel au modèle Ollama local
         response = ollama.chat(
-            model='gemma:2b-instruct',  # Remplace par ton modèle installé si besoin
+            model='gemma:2b-instruct',  # modèle de base plus rapide : 
             messages=[{"role": "user", "content": prompt}]
         )
 
